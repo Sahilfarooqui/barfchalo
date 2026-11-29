@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:14+05:30",
+ "updated": "2026-11-29T13:14+05:30",
  "source": "GoodReturns state-average retail prices (goodreturns.in)",
  "source_url": "https://www.goodreturns.in/petrol-price.html",
  "note": "State averages; your city's pump price can differ by a few rupees.",
@@ -13,8 +13,8 @@
    "diesel": 105.2
   },
   "Arunachal Pradesh": {
-   "petrol": 97.7,
-   "diesel": 87.11
+   "petrol": 97.96,
+   "diesel": 87.32
   },
   "Assam": {
    "petrol": 105.73,
@@ -29,12 +29,12 @@
    "diesel": 89.47
   },
   "Chhattisgarh": {
-   "petrol": 109.73,
-   "diesel": 103.0
+   "petrol": 108.06,
+   "diesel": 101.32
   },
   "Dadra & Nagar Haveli & Daman & Diu": {
-   "petrol": 99.5,
-   "diesel": 95.4
+   "petrol": 99.44,
+   "diesel": 95.33
   },
   "Delhi": {
    "petrol": 102.12,
@@ -53,8 +53,8 @@
    "diesel": 96.01
   },
   "Himachal Pradesh": {
-   "petrol": 103.14,
-   "diesel": 95.27
+   "petrol": 103.15,
+   "diesel": 95.28
   },
   "Jammu & Kashmir": {
    "petrol": 104.13,
@@ -70,7 +70,7 @@
   },
   "Kerala": {
    "petrol": 115.49,
-   "diesel": 104.41
+   "diesel": 104.4
   },
   "Ladakh": {
    "petrol": 110.01,
@@ -81,16 +81,16 @@
    "diesel": 102.8
   },
   "Madhya Pradesh": {
-   "petrol": 114.57,
-   "diesel": 99.64
+   "petrol": 114.36,
+   "diesel": 99.48
   },
   "Maharashtra": {
    "petrol": 111.21,
    "diesel": 97.83
   },
   "Manipur": {
-   "petrol": 106.9,
-   "diesel": 92.59
+   "petrol": 107.32,
+   "diesel": 92.97
   },
   "Meghalaya": {
    "petrol": 102.64,
