@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:41+05:30",
+ "updated": "2026-12-05T13:37+05:30",
  "source": "GoodReturns state-average retail prices (goodreturns.in)",
  "source_url": "https://www.goodreturns.in/petrol-price.html",
  "note": "State averages; your city's pump price can differ by a few rupees.",
@@ -7,6 +7,10 @@
   "Andaman & Nicobar": {
    "petrol": 88.66,
    "diesel": 84.56
+  },
+  "Andhra Pradesh": {
+   "petrol": 117.51,
+   "diesel": 105.2
   },
   "Arunachal Pradesh": {
    "petrol": 97.96,
