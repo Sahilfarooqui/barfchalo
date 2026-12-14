@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:31+05:30",
+ "updated": "2026-12-14T20:05+05:30",
  "source": "GoodReturns state-average retail prices (goodreturns.in)",
  "source_url": "https://www.goodreturns.in/petrol-price.html",
  "note": "State averages; your city's pump price can differ by a few rupees.",
@@ -73,8 +73,8 @@
    "diesel": 104.4
   },
   "Ladakh": {
-   "petrol": 109.94,
-   "diesel": 94.66
+   "petrol": 110.01,
+   "diesel": 94.73
   },
   "Lakshadweep": {
    "petrol": 107.5,
@@ -97,8 +97,8 @@
    "diesel": 94.13
   },
   "Mizoram": {
-   "petrol": 106.54,
-   "diesel": 95.16
+   "petrol": 106.96,
+   "diesel": 95.79
   },
   "Nagaland": {
    "petrol": 104.9,
