@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:32+05:30",
+ "updated": "2026-12-28T22:33+05:30",
  "source": "GoodReturns state-average retail prices (goodreturns.in)",
  "source_url": "https://www.goodreturns.in/petrol-price.html",
  "note": "State averages; your city's pump price can differ by a few rupees.",
@@ -29,8 +29,8 @@
    "diesel": 89.47
   },
   "Chhattisgarh": {
-   "petrol": 108.06,
-   "diesel": 101.32
+   "petrol": 109.73,
+   "diesel": 103.0
   },
   "Dadra & Nagar Haveli & Daman & Diu": {
    "petrol": 99.44,
