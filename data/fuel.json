@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:42+05:30",
+ "updated": "2027-01-02T12:20+05:30",
  "source": "GoodReturns state-average retail prices (goodreturns.in)",
  "source_url": "https://www.goodreturns.in/petrol-price.html",
  "note": "State averages; your city's pump price can differ by a few rupees.",
@@ -13,8 +13,8 @@
    "diesel": 105.2
   },
   "Arunachal Pradesh": {
-   "petrol": 97.96,
-   "diesel": 87.32
+   "petrol": 97.91,
+   "diesel": 87.28
   },
   "Assam": {
    "petrol": 105.73,
@@ -53,11 +53,11 @@
    "diesel": 96.01
   },
   "Himachal Pradesh": {
-   "petrol": 103.15,
-   "diesel": 95.28
+   "petrol": 102.89,
+   "diesel": 95.11
   },
   "Jammu & Kashmir": {
-   "petrol": 104.13,
+   "petrol": 104.1,
    "diesel": 92.81
   },
   "Jharkhand": {
@@ -73,8 +73,8 @@
    "diesel": 104.4
   },
   "Ladakh": {
-   "petrol": 110.01,
-   "diesel": 94.73
+   "petrol": 109.79,
+   "diesel": 94.59
   },
   "Lakshadweep": {
    "petrol": 107.5,
@@ -85,20 +85,20 @@
    "diesel": 99.48
   },
   "Maharashtra": {
-   "petrol": 111.18,
+   "petrol": 111.21,
    "diesel": 97.83
   },
   "Manipur": {
-   "petrol": 106.9,
-   "diesel": 92.59
+   "petrol": 106.91,
+   "diesel": 92.6
   },
   "Meghalaya": {
-   "petrol": 102.64,
-   "diesel": 94.13
+   "petrol": 102.57,
+   "diesel": 94.08
   },
   "Mizoram": {
-   "petrol": 106.54,
-   "diesel": 95.16
+   "petrol": 106.32,
+   "diesel": 95.02
   },
   "Nagaland": {
    "petrol": 104.86,
@@ -121,7 +121,7 @@
    "diesel": 98.25
   },
   "Sikkim": {
-   "petrol": 110.8,
+   "petrol": 110.85,
    "diesel": 97.7
   },
   "Tamil Nadu": {
